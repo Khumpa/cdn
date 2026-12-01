@@ -1,0 +1,20 @@
+{
+	"Supporters":{
+		"Tier1":[
+			"name1",
+			"name2",
+			"name3"
+		],
+		"Tier2":[
+			"name1",
+			"name2",
+			"name3"
+		],
+		"Tier3":[
+			"name1",
+			"name2",
+			"name3",
+			"Khumpa"
+		]
+	}
+}
